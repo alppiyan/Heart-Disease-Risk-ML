@@ -56,16 +56,16 @@ Scikit-learn
 Matplotlib / Seaborn
 Jupyter Notebook / VS Code
 🚀 How to Run the Project
-1. Clone the repository
+1. Clone the repository:
 git clone https://github.com/alppiyan/Heart-Disease-Risk-ML.git
 cd Heart-Disease-Risk-ML
-2. Create virtual environment
+2. Create virtual environment:
 python -m venv .venv
-3. Activate environment
+3. Activate environment:
 .venv\Scripts\activate
-4. Install dependencies
+4. Install dependencies:
 pip install -r requirements.txt
-5. Run project
+5. Run project:
 python app.py
 📁 Project Structure
 Heart-Disease-Risk-ML/
